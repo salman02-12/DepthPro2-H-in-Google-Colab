@@ -2,7 +2,7 @@
 
 This repository provides a streamlined, easy-to-use Google Colab notebook for running **Apple Depth Pro 2** (`DepthPro2-H`, `DepthPro2-L`, `DepthPro2-B`, and `DepthPro2-S`) along with the shared **DepthPro2-focal** estimator. Generate sharp metric depth maps (in meters) from any photo and temporally consistent depth maps from videos—complete with 16-bit grayscale PNGs for VFX/3D software (Blender, Nuke, After Effects), raw `.npz` files, and one-click ZIP downloads on a free Google Colab T4 GPU.
 
-**🎥 Watch the Tutorial:** [How to Use](https://www.youtube.com/watch?v=soon)
+**🎥 Watch the Tutorial:** [How to Use](https://www.youtube.com/watch?v=fd5VypwMNEU)
 
 **🚀 Run in Colab:** [Open Google Colab Notebook](https://colab.research.google.com/drive/1XYKzh4IZlFEBZT1gCvpl8nr-NKWJsWQi?usp=sharing)
 
